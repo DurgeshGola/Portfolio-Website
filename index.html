@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Durgesh Gola Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Portfolio</div>
+    <button class="menu-btn"><i class="fas fa-bars"></i></button>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#Training">Training</a>
+      <a href="#skills">Skills</a>
+      <a href="#certification">Certification</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h1>Hello, I'm <span>Durgesh Gola</span></h1>
+      <h2>I am a <span class="typing"></span></h2>
+      <p>Frontend & MERN Developer</p>
+      <a href="#projects" class="btn">View Work</a>
+    </div>
+    <div class="home-img">
+      <img src="Profile.jpeg" alt="">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about reveal">
+    <div class="about-img">
+      <img src="about.jpg">
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I am a results-driven MERN Stack Developer with a strong passion for designing and developing high-performance
+        web applications. I specialize in building full-stack solutions using MongoDB, Express.js, React, and Node.js.
+        I have developed projects like a Parking Management System and File Upload API, and continuously improve my
+        skills to build impactful applications.
+      </p>
+    </div>
+  </section>
+
+  <!-- TRAINING / EXPERIENCE -->
+  <section id="training" class="training reveal">
+    <h2>Training & Experience</h2>
+    <div class="training-container">
+      <div class="training-card">
+        <h3>Full Stack Developer Training (Java)</h3>
+        <p><strong>Duration:</strong> 2 Months</p>
+        <p>
+          Successfully completed a 2-month training program in Full Stack Development using Java.
+          Gained hands-on experience in building dynamic web applications using technologies like
+          HTML, CSS, JavaScript, Java, and database integration. Worked on real-world projects
+          and improved problem-solving and development skills.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills reveal">
+    <h2>Skills</h2>
+    <div class="skill">
+      <p>HTML</p>
+      <div class="progress"><span style="width:90%"></span></div>
+    </div>
+    <div class="skill">
+      <p>CSS</p>
+      <div class="progress"><span style="width:85%"></span></div>
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Java</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Git & GitHub</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+    <div class="skill">
+      <p>SQL & MongoDB</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Cloud Computing</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="certifications reveal">
+    <h2>Certifications</h2>
+    <div class="cert-container">
+      <!-- CERT 1 -->
+      <div class="cert-card">
+        <h3>Cloud Computing</h3>
+        <p>Complete Oracle Cloud Infrastructure 2025 Certified Foundations Associate.</p>
+        <a href="Cloud certificate.pdf" target="_blank">View Certificate</a>
+      </div>
+      <!-- CERT 2 -->
+      <div class="cert-card">
+        <h3>FullStack Developer Using Java</h3>
+        <p>Certified in HTML, CSS, JavaScript and responsive design.</p>
+        <a href="JOVAC Certificate.pdf" target="_blank">View Certificate</a>
+      </div>
+      <!-- CERT 3 -->
+      <div class="cert-card">
+        <h3>Machine Learning & GenAI Workshop Certification</h3>
+        <p>Completed Machine Learning & GenAI Workshop Certification certification.</p>
+        <a href="Machine Learning.pdf" target="_blank">View Certificate</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects reveal">
+    <h2>Projects</h2>
+    <div class="filter-buttons">
+      <button data-filter="all">All</button>
+      <button data-filter="web">Web</button>
+    </div>
+    <div class="project-container">
+      <div class="project-card" data-category="web">
+        <img src="Parking.jpg.png">
+        <h3>Parking Management System</h3>
+      </div>
+      <div class="project-card" data-category="web">
+        <img src="project3.jpg">
+        <h3>File Upload API</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="resume reveal">
+    <h2>Resume</h2>
+    <div class="resume-container">
+      <p>You can download my resume to know more about my skills and experience.</p>
+      <a href="MY_RESUME.pdf" download class="resume-btn">
+        <i class="fas fa-download"></i> Download Resume
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact reveal">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <!-- CONTACT INFO -->
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p>Feel free to reach out for collaboration or opportunities.</p>
+
+        <p><i class="fas fa-user"></i> Durgesh Gola</p>
+        <p><i class="fas fa-envelope"></i> durgeshdaksh647@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +91 9045522829</p>
+        <p><i class="fas fa-map-marker-alt"></i> India</p>
+
+        <div class="social-links">
+          <a href="https://github.com/DurgeshGola" target="_blank">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/durgesh-gola-6497b5307/" target="_blank">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:durgeshdaksh647@gmail.com">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <!-- CONTACT FORM -->
+      <form>
+        <input id="name" placeholder="Name">
+        <input id="email" placeholder="Email">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Durgesh Gola</p>
+  </footer>
+  <button class="top-btn">↑</button>
+  <button id="dark-mode-toggle">🌙</button>
+  <script src="script.js"></script>
+</body>
+
+</html>
